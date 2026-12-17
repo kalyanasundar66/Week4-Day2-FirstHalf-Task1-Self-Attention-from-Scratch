@@ -1,0 +1,2 @@
+c:\Users\DELL\OneDrive\Documents\Downloads\mermaid-diagram.png
+Input Tokens X - 4 x 3Linear ProjectionsQuery Q = X x WqKey K = X x WkValue V = X x WvCalculate Q x K transposeDivide by Square Root of dApply SoftmaxAttention Weights - 4 x 4Multiply Attention Weights x VFinal Attention Output - 4 x 3
