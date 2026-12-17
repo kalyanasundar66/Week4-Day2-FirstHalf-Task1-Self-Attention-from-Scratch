@@ -214,7 +214,7 @@ The process includes:
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/kalyanasundar66/Self-Attention-from-Scratch.git
+git clone https://github.com/kalyanasundar66/Week4-Day2-FirstHalf-Task1-Self-Attention-from-Scratch.git
 ```
 
 ### Step 2: Navigate to the project folder
